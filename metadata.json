@@ -1,0 +1,7 @@
+{
+  "name": "PPPR",
+  "description": "PPPR - A professional multimodal AI workspace featuring real-time Voice Live API, Vision Chat, and Image Generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
